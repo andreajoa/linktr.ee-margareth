@@ -4,993 +4,558 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Margareth Almeida — Neuropsicopedagoga</title>
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-14K5EVCMKV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-14K5EVCMKV');
-</script>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Syne:wght@300;400;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<meta name="description" content="Margareth Almeida, Neuropsicopedagoga. Autismo, TDAH e neurodiversidade com ciência e afeto.">
+<meta name="theme-color" content="#F2E8E1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --cream:#F5F0E8;
-  --deep:#0D1B2A;
-  --gold:#B8733A;
-  --gold2:#E8A060;
-  --warm:#EDE5D8;
-  --muted:#8A7F74;
-  --white:#FFFDF9;
-  --border:rgba(255,255,255,0.12);
-  --border-h:rgba(184,115,58,0.45);
-}
-html{scroll-behavior:smooth;overflow-x:hidden}
-body{
-  background:var(--deep);
-  font-family:'Syne',sans-serif;
-  min-height:100vh;
-  overflow-x:hidden;
-  cursor:none;
-  color:var(--white);
-  width:100%;
-  max-width:100vw;
-}
+  :root {
+    --base: #F2E8E1;
+    --base-deep: #EADDD4;
+    --ink: #1B2D5B;
+    --ink-soft: rgba(27, 45, 91, 0.72);
+    --ink-mute: rgba(27, 45, 91, 0.48);
+    --terra: #C76B4A;
+    --terra-deep: #BF6040;
+    --skin: #F5EDE8;
+    --blush: #E8B4A8;
+    --burgundy: #B05E50;
+    --card: rgba(255, 253, 250, 0.72);
+    --card-solid: #FFFBF8;
+    --line: rgba(27, 45, 91, 0.10);
+    --shadow: 0 18px 40px rgba(27, 45, 91, 0.08);
+    --radius: 18px;
+    --radius-sm: 14px;
+  }
 
-/* === GRAIN === */
-.grain{
-  position:fixed;inset:0;z-index:100;pointer-events:none;opacity:0.035;
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-  background-size:128px 128px;
-}
+  * { margin: 0; padding: 0; box-sizing: border-box; }
 
-/* === ANIMATED BG === */
-.bg-canvas{position:fixed;inset:0;z-index:0;overflow:hidden}
-.blob{position:absolute;border-radius:50%;filter:blur(80px);animation:drift 18s ease-in-out infinite;opacity:0.18}
-.blob1{width:600px;height:600px;background:#B8733A;top:-200px;left:-200px;animation-delay:0s}
-.blob2{width:500px;height:500px;background:#1a4a6e;bottom:-150px;right:-150px;animation-delay:-7s}
-.blob3{width:350px;height:350px;background:#8B4513;top:40%;left:40%;animation-delay:-13s}
-@keyframes drift{
-  0%,100%{transform:translate(0,0) scale(1)}
-  33%{transform:translate(40px,-30px) scale(1.05)}
-  66%{transform:translate(-30px,40px) scale(0.95)}
-}
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
 
-/* === GRID === */
-.grid-lines{
-  position:fixed;inset:0;z-index:1;pointer-events:none;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
-  background-size:60px 60px;
-}
+  body {
+    min-height: 100dvh;
+    font-family: "DM Sans", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--base);
+    overflow-x: hidden;
+  }
 
-/* === PARTICLES === */
-.particles{position:fixed;inset:0;z-index:1;pointer-events:none}
-.particle{
-  position:absolute;border-radius:50%;opacity:0;
-  animation:floatUp linear infinite;
-}
-@keyframes floatUp{
-  0%{transform:translateY(100vh) scale(0);opacity:0}
-  10%{opacity:0.6}
-  90%{opacity:0.6}
-  100%{transform:translateY(-10vh) translateX(var(--drift)) scale(1);opacity:0}
-}
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+      radial-gradient(ellipse 70% 50% at 12% -10%, rgba(232, 180, 168, 0.45), transparent 55%),
+      radial-gradient(ellipse 55% 45% at 100% 8%, rgba(199, 107, 74, 0.14), transparent 50%),
+      radial-gradient(ellipse 50% 40% at 80% 100%, rgba(176, 94, 80, 0.10), transparent 55%),
+      linear-gradient(180deg, var(--base) 0%, var(--base-deep) 100%);
+  }
 
-/* === WELCOME BAR === */
-.welcome-bar{
-  position:relative;z-index:10;
-  background:linear-gradient(90deg,rgba(184,115,58,0.18),rgba(232,160,96,0.1),rgba(184,115,58,0.18));
-  border-bottom:1px solid rgba(184,115,58,0.2);
-  padding:14px 20px;
-  text-align:center;
-  animation:welcomeGlow 3s ease-in-out infinite alternate;
-}
-.welcome-bar p{
-  font-family:'Playfair Display',serif;
-  font-style:italic;
-  font-size:14px;
-  color:rgba(255,253,249,0.9);
-  letter-spacing:0.5px;
-}
-.welcome-bar .hl{color:var(--gold2);font-weight:700;font-style:normal}
-.welcome-bar .sparkle{display:inline-block;animation:sparkle 1.5s ease-in-out infinite alternate}
-@keyframes sparkle{0%{opacity:0.5;transform:scale(0.9)}100%{opacity:1;transform:scale(1.1)}}
-@keyframes welcomeGlow{
-  0%{background:linear-gradient(90deg,rgba(184,115,58,0.15),rgba(232,160,96,0.08),rgba(184,115,58,0.15))}
-  100%{background:linear-gradient(90deg,rgba(184,115,58,0.22),rgba(232,160,96,0.12),rgba(184,115,58,0.22))}
-}
+  .grain {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 160px 160px;
+  }
 
-/* === MAIN === */
-.wrap{
-  position:relative;z-index:10;
-  max-width:560px;margin:0 auto;
-  padding:0 24px 100px;
-}
+  .wrap {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 440px);
+    margin: 0 auto;
+    padding: 28px 18px 56px;
+  }
 
-/* === HERO === */
-.hero{
-  padding-top:64px;
-  text-align:center;
-  margin-bottom:36px;
-}
+  /* Welcome strip */
+  .welcome {
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+    padding: 12px 16px;
+    margin-bottom: 28px;
+    border-radius: 999px;
+    background: rgba(255, 251, 248, 0.65);
+    border: 1px solid var(--line);
+    backdrop-filter: blur(10px);
+  }
+  .welcome strong {
+    color: var(--terra-deep);
+    font-weight: 600;
+  }
 
-/* === STATIC PROFILE === */
-.photo-frame{
-  position:relative;
-  display:inline-block;
-  margin-bottom:28px;
-}
-.photo-ring{
-  width:120px;height:120px;
-  border-radius:50%;
-  padding:3px;
-  background:conic-gradient(from 0deg, #B8733A, #E8A060, #1a4a6e, #B8733A);
-  display:inline-flex;
-  align-items:center;justify-content:center;
-  animation:ringRotate 12s linear infinite;
-  box-shadow:0 0 30px rgba(184,115,58,0.35),0 0 60px rgba(184,115,58,0.12);
-}
-@keyframes ringRotate{to{transform:rotate(360deg)}}
-.photo-inner{
-  width:100%;height:100%;
-  border-radius:50%;
-  overflow:hidden;
-  background:var(--deep);
-  animation:ringRotate 12s linear infinite reverse;
-}
-.photo-inner img{
-  width:100%;height:100%;
-  object-fit:cover;display:block;
-}
+  /* Hero */
+  .hero {
+    text-align: center;
+    margin-bottom: 28px;
+  }
 
-.live-badge{
-  position:absolute;bottom:4px;right:-4px;
-  background:var(--gold);color:#fff;
-  font-size:9px;font-weight:600;letter-spacing:2px;
-  padding:4px 10px;border-radius:20px;
-  text-transform:uppercase;
-  box-shadow:0 0 20px rgba(184,115,58,0.6);
-  animation:pulseBadge 2s ease-in-out infinite;
-}
-@keyframes pulseBadge{
-  0%,100%{box-shadow:0 0 20px rgba(184,115,58,0.6)}
-  50%{box-shadow:0 0 32px rgba(184,115,58,0.9)}
-}
+  .photo {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
 
-/* === TYPOGRAPHY === */
-.hero-eyebrow{
-  font-size:10px;font-weight:600;letter-spacing:4px;
-  color:var(--gold);text-transform:uppercase;
-  margin-bottom:10px;
-  opacity:0;animation:up 0.8s 0.2s ease forwards;
-}
-.hero-name{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(36px,8vw,52px);
-  font-weight:900;
-  color:var(--white);
-  line-height:1.0;letter-spacing:-1px;
-  margin-bottom:4px;
-  opacity:0;animation:up 0.8s 0.3s ease forwards;
-}
-.hero-name em{
-  font-style:italic;
-  background:linear-gradient(90deg,#B8733A,#E8A060);
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-  background-clip:text;
-}
-.hero-role{
-  font-size:13px;font-weight:300;letter-spacing:3px;
-  color:rgba(255,255,255,0.55);
-  text-transform:uppercase;margin-bottom:20px;
-  opacity:0;animation:up 0.8s 0.4s ease forwards;
-}
-.hero-tagline{
-  font-family:'Playfair Display',serif;
-  font-style:italic;font-size:18px;
-  color:rgba(245,240,232,0.8);
-  line-height:1.55;
-  max-width:340px;margin:0 auto 24px;
-  opacity:0;animation:up 0.8s 0.5s ease forwards;
-}
-.rule{
-  width:1px;height:48px;
-  background:linear-gradient(180deg,transparent,var(--gold),transparent);
-  margin:0 auto 24px;
-  opacity:0;animation:up 0.8s 0.55s ease forwards;
-}
+  .photo-ring {
+    width: 118px;
+    height: 118px;
+    border-radius: 50%;
+    padding: 4px;
+    background:
+      linear-gradient(145deg, var(--terra), var(--blush) 45%, var(--burgundy));
+    box-shadow:
+      0 12px 28px rgba(199, 107, 74, 0.22),
+      0 0 0 6px rgba(245, 237, 232, 0.85);
+  }
 
-/* === SOCIALS === */
-.socials{
-  display:flex;justify-content:center;gap:10px;
-  opacity:0;animation:up 0.8s 0.6s ease forwards;
-  flex-wrap:wrap;
-}
-.soc{
-  border:1px solid var(--border);
-  border-radius:40px;padding:8px 18px;
-  font-size:11px;font-weight:600;letter-spacing:1.5px;
-  color:rgba(255,255,255,0.7);text-transform:uppercase;
-  text-decoration:none;
-  transition:all 0.25s;cursor:none;
-  background:rgba(255,255,255,0.04);
-  backdrop-filter:blur(8px);
-}
-.soc:hover{
-  border-color:var(--gold);color:var(--gold);
-  background:rgba(184,115,58,0.1);
-  transform:translateY(-2px);
-  box-shadow:0 8px 24px rgba(184,115,58,0.2);
-}
-.soc svg{width:14px;height:14px;vertical-align:-2px;margin-right:4px}
+  .photo-ring img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    border: 3px solid var(--card-solid);
+  }
 
-/* === SECTION DIVIDER === */
-.sect-head{
-  display:flex;align-items:center;gap:14px;
-  margin:36px 0 16px;
-  opacity:0;animation:up 0.7s ease forwards;
-}
-.sect-line{flex:1;height:1px;background:rgba(255,255,255,0.08)}
-.sect-label{
-  font-size:9px;font-weight:600;letter-spacing:4px;
-  color:rgba(255,255,255,0.35);text-transform:uppercase;
-  white-space:nowrap;
-}
+  .badge {
+    position: absolute;
+    right: -2px;
+    bottom: 6px;
+    background: var(--ink);
+    color: var(--skin);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 10px;
+    border-radius: 999px;
+    box-shadow: 0 6px 16px rgba(27, 45, 91, 0.2);
+  }
 
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--terra);
+    margin-bottom: 8px;
+  }
 
-/* === CAA NEURO FEATURE CARD === */
-.caa-feature{
-  display:block;
-  margin:0 0 26px;
-  padding:22px 20px;
-  border-radius:22px;
-  text-decoration:none;
-  position:relative;
-  overflow:hidden;
-  background:
-    radial-gradient(circle at top left,rgba(78,201,160,0.28),transparent 42%),
-    linear-gradient(135deg,rgba(78,201,160,0.18),rgba(184,115,58,0.10),rgba(13,27,42,0.85));
-  border:1px solid rgba(78,201,160,0.55);
-  box-shadow:0 18px 55px rgba(0,0,0,0.38),0 0 38px rgba(78,201,160,0.14);
-  opacity:0;
-  animation:up 0.7s 0.62s ease forwards;
-}
-.caa-feature:hover{
-  transform:translateY(-4px) scale(1.01);
-  box-shadow:0 22px 70px rgba(0,0,0,0.48),0 0 55px rgba(78,201,160,0.24);
-}
-.caa-feature-top{
-  display:flex;
-  align-items:center;
-  gap:14px;
-  margin-bottom:14px;
-}
-.caa-feature-icon{
-  width:54px;
-  height:54px;
-  border-radius:18px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:28px;
-  background:rgba(78,201,160,0.14);
-  border:1px solid rgba(78,201,160,0.35);
-  box-shadow:inset 0 0 18px rgba(78,201,160,0.08);
-}
-.caa-feature-kicker{
-  font-size:9px;
-  letter-spacing:3px;
-  text-transform:uppercase;
-  color:#4ec9a0;
-  font-weight:700;
-  margin-bottom:4px;
-}
-.caa-feature-title{
-  font-family:'Playfair Display',serif;
-  font-size:23px;
-  line-height:1.1;
-  color:var(--white);
-  font-weight:900;
-}
-.caa-feature-copy{
-  font-size:13px;
-  line-height:1.6;
-  color:rgba(255,255,255,0.72);
-  margin-bottom:14px;
-}
-.caa-feature-pills{
-  display:flex;
-  flex-wrap:wrap;
-  gap:7px;
-  margin-bottom:16px;
-}
-.caa-feature-pills span{
-  font-size:10px;
-  color:rgba(255,255,255,0.78);
-  border:1px solid rgba(255,255,255,0.12);
-  background:rgba(255,255,255,0.05);
-  border-radius:999px;
-  padding:6px 10px;
-}
-.caa-feature-btn{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  width:100%;
-  padding:13px 16px;
-  border-radius:14px;
-  background:linear-gradient(135deg,#00885f,#4ec9a0);
-  color:#fff;
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:1.4px;
-  text-transform:uppercase;
-  box-shadow:0 10px 30px rgba(78,201,160,0.26);
-}
+  .name {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: clamp(34px, 9vw, 44px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
 
-/* === CAROUSEL === */
-.carousel-wrap{
-  position:relative;
-  border-radius:18px;
-  overflow:hidden;
-  border:1px solid var(--border-h);
-  background:linear-gradient(135deg,rgba(184,115,58,0.12),rgba(232,160,96,0.06));
-  backdrop-filter:blur(16px);
-  margin-bottom:8px;
-  opacity:0;animation:up 0.7s 0.65s ease forwards;
-  box-shadow:0 4px 30px rgba(184,115,58,0.1);
-}
-.carousel-track{
-  display:flex;
-  transition:transform 0.6s cubic-bezier(0.25,0.8,0.25,1);
-}
-.carousel-slide{
-  min-width:100%;
-  padding:28px 24px 24px;
-  text-align:center;
-}
-.carousel-emoji{
-  font-size:28px;
-  margin-bottom:12px;
-}
-.carousel-msg{
-  font-family:'Playfair Display',serif;
-  font-size:15px;font-weight:400;
-  color:rgba(255,253,249,0.85);
-  line-height:1.65;
-  font-style:italic;
-  margin-bottom:14px;
-}
-.carousel-msg .hl{
-  color:var(--gold2);
-  font-weight:700;
-  font-style:normal;
-}
-.carousel-author{
-  font-size:11px;font-weight:600;
-  letter-spacing:2px;
-  color:var(--gold);
-  text-transform:uppercase;
-}
-.carousel-cta{
-  display:inline-block;
-  margin-top:16px;
-  padding:8px 22px;
-  border-radius:40px;
-  background:linear-gradient(135deg,var(--gold),var(--gold2));
-  color:#fff;
-  font-size:11px;font-weight:600;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-  text-decoration:none;
-  transition:all 0.3s;
-  box-shadow:0 4px 16px rgba(184,115,58,0.35);
-}
-.carousel-cta:hover{
-  transform:translateY(-2px) scale(1.03);
-  box-shadow:0 8px 28px rgba(184,115,58,0.5);
-}
-.carousel-nav{
-  display:flex;justify-content:center;align-items:center;
-  gap:12px;padding:12px 0 14px;
-  border-top:1px solid rgba(184,115,58,0.15);
-}
-.carousel-dot{
-  width:6px;height:6px;border-radius:50%;
-  background:rgba(255,255,255,0.2);
-  transition:all 0.3s;cursor:pointer;
-}
-.carousel-dot.active{
-  background:var(--gold);
-  box-shadow:0 0 8px var(--gold);
-  width:22px;border-radius:4px;
-}
-.carousel-btn{
-  width:28px;height:28px;border-radius:50%;
-  border:1px solid var(--border);
-  background:rgba(255,255,255,0.04);
-  color:rgba(255,255,255,0.5);
-  display:flex;align-items:center;justify-content:center;
-  cursor:pointer;transition:all 0.3s;font-size:14px;
-}
-.carousel-btn:hover{
-  border-color:var(--gold);color:var(--gold);
-  background:rgba(184,115,58,0.1);
-}
+  .name em {
+    font-style: italic;
+    color: var(--terra-deep);
+  }
 
-/* === LINKS === */
-.links{display:flex;flex-direction:column;gap:10px}
+  .role {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 14px;
+  }
 
-.lnk{
-  display:flex;align-items:center;gap:16px;
-  padding:18px 20px;border-radius:16px;
-  text-decoration:none;cursor:none;
-  position:relative;overflow:hidden;
-  transition:all 0.35s cubic-bezier(0.34,1.56,0.64,1);
-  opacity:0;animation:up 0.6s ease forwards;
-  border:1px solid var(--border);
-  background:rgba(255,255,255,0.04);
-  backdrop-filter:blur(12px);
-}
-.lnk::before{
-  content:'';position:absolute;inset:0;
-  background:linear-gradient(135deg,rgba(184,115,58,0.08),transparent);
-  opacity:0;transition:opacity 0.3s;
-}
-.lnk:hover{
-  transform:translateY(-3px) scale(1.01);
-  box-shadow:0 16px 40px rgba(0,0,0,0.4),0 0 0 1px var(--border-h);
-  border-color:var(--border-h);
-}
-.lnk:hover::before{opacity:1}
+  .tagline {
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    font-size: 16px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+    max-width: 32ch;
+    margin: 0 auto 18px;
+  }
 
-.lnk.primary{
-  background:linear-gradient(135deg,rgba(184,115,58,0.15),rgba(232,160,96,0.08));
-  border-color:rgba(184,115,58,0.3);
-}
-.lnk.featured{
-  background:linear-gradient(135deg,rgba(26,74,110,0.25),rgba(13,27,42,0.5));
-  border-color:rgba(26,74,110,0.35);
-}
-.lnk.whatsapp{
-  background:linear-gradient(135deg,rgba(37,211,102,0.12),rgba(37,211,102,0.04));
-  border-color:rgba(37,211,102,0.3);
-}
-.lnk.whatsapp:hover{
-  border-color:rgba(37,211,102,0.5);
-  box-shadow:0 16px 40px rgba(0,0,0,0.4),0 0 0 1px rgba(37,211,102,0.4),0 0 30px rgba(37,211,102,0.1);
-}
+  .divider {
+    width: 48px;
+    height: 2px;
+    margin: 0 auto 18px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, var(--terra), var(--blush));
+  }
 
-.lnk-icon{
-  width:46px;height:46px;border-radius:14px;
-  background:rgba(255,255,255,0.07);
-  display:flex;align-items:center;justify-content:center;
-  font-size:22px;flex-shrink:0;
-  transition:transform 0.3s;
-  border:1px solid rgba(255,255,255,0.06);
-}
-.lnk:hover .lnk-icon{transform:scale(1.1) rotate(-4deg)}
+  .socials {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
 
-.lnk-body{flex:1;min-width:0}
-.lnk-title{
-  font-size:14px;font-weight:600;
-  color:rgba(255,255,255,0.95);
-  line-height:1.3;margin-bottom:2px;
-}
-.lnk-sub{
-  font-size:11.5px;font-weight:300;
-  color:rgba(255,255,255,0.5);
-}
+  .soc {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 9px 14px;
+    border-radius: 999px;
+    background: var(--card-solid);
+    border: 1px solid var(--line);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .soc:hover {
+    transform: translateY(-2px);
+    border-color: rgba(199, 107, 74, 0.45);
+    box-shadow: var(--shadow);
+  }
+  .soc svg {
+    width: 14px;
+    height: 14px;
+  }
 
-.lnk-arr{
-  width:34px;height:34px;border-radius:50%;
-  border:1px solid var(--border);
-  display:flex;align-items:center;justify-content:center;
-  color:rgba(255,255,255,0.4);font-size:14px;
-  flex-shrink:0;
-  transition:all 0.3s;
-}
-.lnk:hover .lnk-arr{
-  background:var(--gold);border-color:var(--gold);
-  color:#fff;transform:translateX(2px);
-}
+  /* Quote */
+  .quote {
+    margin: 0 0 22px;
+    padding: 18px 18px 16px;
+    border-radius: var(--radius);
+    background: linear-gradient(160deg, rgba(255, 251, 248, 0.9), rgba(245, 237, 232, 0.85));
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+  .quote p {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 15.5px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  .quote p span {
+    color: var(--terra-deep);
+    font-weight: 600;
+  }
+  .quote footer {
+    margin-top: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
 
-.lnk-badge{
-  position:absolute;top:10px;right:16px;
-  font-family:'JetBrains Mono',monospace;
-  font-size:8px;font-weight:500;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-  color:rgba(255,255,255,0.25);
-  transition:color 0.3s;
-}
-.lnk:hover .lnk-badge{color:rgba(255,255,255,0.5)}
+  /* Sections */
+  .sect {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 26px 0 12px;
+  }
+  .sect::before,
+  .sect::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+  .sect span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    white-space: nowrap;
+  }
 
-/* === DELAYS === */
-.lnk:nth-child(1){animation-delay:0.6s}
-.lnk:nth-child(2){animation-delay:0.66s}
-.lnk:nth-child(3){animation-delay:0.72s}
-.lnk:nth-child(4){animation-delay:0.78s}
-.lnk:nth-child(5){animation-delay:0.84s}
-.lnk:nth-child(6){animation-delay:0.90s}
-.lnk:nth-child(7){animation-delay:0.96s}
-.lnk:nth-child(8){animation-delay:1.02s}
-.lnk:nth-child(9){animation-delay:1.08s}
-.lnk:nth-child(10){animation-delay:1.14s}
+  /* Links */
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
 
-/* === MARQUEE === */
-.marquee-wrap{
-  overflow:hidden;border-top:1px solid rgba(255,255,255,0.06);
-  border-bottom:1px solid rgba(255,255,255,0.06);
-  padding:12px 0;margin:44px 0 0;
-  opacity:0;animation:up 0.7s 1.1s ease forwards;
-}
-.marquee-inner{
-  display:flex;gap:40px;white-space:nowrap;
-  animation:marquee 22s linear infinite;
-}
-.marquee-inner span{
-  font-size:10px;font-weight:600;letter-spacing:4px;
-  color:rgba(255,255,255,0.15);text-transform:uppercase;
-}
-.marquee-inner span.accent{color:rgba(184,115,58,0.5)}
-@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .lnk {
+    display: grid;
+    grid-template-columns: 48px 1fr 28px;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 14px 14px 12px;
+    text-decoration: none;
+    color: inherit;
+    border-radius: var(--radius);
+    background: var(--card-solid);
+    border: 1px solid var(--line);
+    box-shadow: 0 8px 20px rgba(27, 45, 91, 0.04);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .lnk:hover {
+    transform: translateY(-2px);
+    border-color: rgba(199, 107, 74, 0.35);
+    box-shadow: var(--shadow);
+  }
+  .lnk:active {
+    transform: translateY(0) scale(0.99);
+  }
 
-/* === SKILLS === */
-.pills{
-  display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;
-  opacity:0;animation:up 0.7s 1.15s ease forwards;
-}
-.pill{
-  border:1px solid var(--border);
-  border-radius:40px;padding:7px 14px;
-  font-size:11px;font-weight:400;
-  color:rgba(255,255,255,0.5);
-  background:rgba(255,255,255,0.03);
-  letter-spacing:0.5px;
-  transition:all 0.3s;
-  cursor:default;
-}
-.pill:hover{
-  border-color:var(--gold);
-  color:var(--gold2);
-  background:rgba(184,115,58,0.08);
-  transform:translateY(-2px);
-}
+  .lnk.accent {
+    background: linear-gradient(135deg, rgba(199, 107, 74, 0.12), rgba(232, 180, 168, 0.18));
+    border-color: rgba(199, 107, 74, 0.28);
+  }
 
-/* === FOOTER === */
-.footer{
-  margin-top:48px;text-align:center;
-  opacity:0;animation:up 0.7s 1.2s ease forwards;
-}
-.footer-sig{
-  font-family:'Playfair Display',serif;
-  font-style:italic;font-size:15px;
-  color:rgba(255,255,255,0.2);letter-spacing:1px;
-}
-.footer-crp{
-  font-size:10px;color:rgba(255,255,255,0.12);margin-top:4px;letter-spacing:2px;
-}
+  .lnk.whatsapp {
+    background: linear-gradient(135deg, rgba(176, 94, 80, 0.10), rgba(245, 237, 232, 0.95));
+    border-color: rgba(176, 94, 80, 0.28);
+  }
 
-/* === WHATSAPP FLOAT === */
-.wa-float{
-  position:fixed;bottom:24px;right:24px;z-index:100;
-  width:56px;height:56px;border-radius:50%;
-  background:#25D366;
-  display:flex;align-items:center;justify-content:center;
-  box-shadow:0 4px 20px rgba(37,211,102,0.4),0 0 40px rgba(37,211,102,0.12);
-  transition:all 0.4s cubic-bezier(0.34,1.56,0.64,1);
-  animation:waFloat 3s ease-in-out infinite;
-  text-decoration:none;cursor:none;
-}
-.wa-float:hover{
-  transform:scale(1.15) translateY(-3px);
-  box-shadow:0 8px 30px rgba(37,211,102,0.6),0 0 60px rgba(37,211,102,0.2);
-  animation:none;
-}
-.wa-float svg{width:28px;height:28px;fill:#fff}
-@keyframes waFloat{
-  0%,100%{transform:translateY(0)}
-  50%{transform:translateY(-6px)}
-}
+  .ico {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-sm);
+    display: grid;
+    place-items: center;
+    background: var(--skin);
+    border: 1px solid rgba(27, 45, 91, 0.06);
+    color: var(--terra-deep);
+  }
+  .ico svg {
+    width: 22px;
+    height: 22px;
+  }
 
-/* === CURSOR === */
-.cursor{position:fixed;pointer-events:none;z-index:9999;mix-blend-mode:difference}
-.cursor-dot{width:8px;height:8px;background:#fff;border-radius:50%;transform:translate(-50%,-50%);transition:transform 0.1s}
-.cursor-ring{position:fixed;width:36px;height:36px;border:1px solid rgba(255,255,255,0.4);border-radius:50%;transform:translate(-50%,-50%);transition:all 0.12s ease;pointer-events:none;z-index:9998}
+  .lnk-body {
+    min-width: 0;
+  }
+  .lnk-title {
+    font-size: 14.5px;
+    font-weight: 650;
+    line-height: 1.25;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .lnk-sub {
+    font-size: 12.5px;
+    line-height: 1.35;
+    color: var(--ink-mute);
+  }
 
-/* === ANIMATIONS === */
-@keyframes up{
-  from{opacity:0;transform:translateY(20px)}
-  to{opacity:1;transform:translateY(0)}
-}
+  .arr {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--ink-mute);
+    border: 1px solid var(--line);
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+  .lnk:hover .arr {
+    background: var(--terra);
+    border-color: var(--terra);
+    color: #fff;
+  }
 
-/* === RESPONSIVE === */
-@media(max-width:600px){
-  .wrap{padding:0 16px 80px}
-  .photo-ring{width:100px;height:100px}
-  .lnk{padding:16px 18px;gap:12px}
-  .lnk-icon{width:42px;height:42px;font-size:20px}
-  .name{letter-spacing:-1px}
-  .wa-float{bottom:16px;right:16px;width:50px;height:50px}
-  .wa-float svg{width:24px;height:24px}
-}
-@media(hover:none){
-  body{cursor:auto}
-  .cursor,.cursor-ring{display:none !important}
-  .lnk,.soc,.pill,.carousel-btn,.carousel-dot,.wa-float{cursor:pointer}
-}
+  /* Pills */
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .pill {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ink-soft);
+    background: rgba(255, 251, 248, 0.8);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 8px 12px;
+  }
+
+  /* Footer */
+  .footer {
+    margin-top: 36px;
+    text-align: center;
+  }
+  .footer-name {
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--ink-soft);
+  }
+  .footer-role {
+    margin-top: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* Floating WhatsApp */
+  .wa-float {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 20;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, var(--terra), var(--terra-deep));
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 12px 28px rgba(199, 107, 74, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .wa-float:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 16px 34px rgba(191, 96, 64, 0.42);
+  }
+  .wa-float svg {
+    width: 26px;
+    height: 26px;
+    fill: currentColor;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .wrap { padding: 22px 14px 72px; }
+    .photo-ring { width: 108px; height: 108px; }
+    .lnk { grid-template-columns: 44px 1fr 26px; gap: 10px; }
+    .ico { width: 44px; height: 44px; }
+  }
 </style>
 </head>
 <body>
+  <div class="grain" aria-hidden="true"></div>
 
-<div class="grain"></div>
-<div class="bg-canvas">
-  <div class="blob blob1"></div>
-  <div class="blob blob2"></div>
-  <div class="blob blob3"></div>
-</div>
-<div class="grid-lines"></div>
-<div class="particles" id="particles"></div>
-<div class="cursor"><div class="cursor-dot"></div></div>
-<div class="cursor-ring" id="ring"></div>
-
-<!-- WHATSAPP FLOAT -->
-<a href="https://api.whatsapp.com/send/?phone=5513978141244&text=Oi%20Margareth%21%20Vim%20pelo%20seu%20perfil%20%E2%9D%A4%EF%B8%8F&type=phone_number&app_absent=0" class="wa-float" target="_blank">
-  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-</a>
-
-<!-- WELCOME BAR -->
-<div class="welcome-bar" id="welcomeBar">
-  <p><span class="sparkle">✨</span> Que bom ter você aqui! <span class="hl">Toda criança merece ser compreendida e amada.</span> Vamos juntas? <span class="sparkle">✨</span></p>
-</div>
-
-<div class="wrap">
-
-  <!-- HERO -->
-  <div class="hero">
-    <div class="photo-frame">
-      <div class="photo-ring">
-        <div class="photo-inner">
-          <img src="image/perfil.jpg" alt="Margareth Almeida">
-        </div>
-      </div>
-      <div class="live-badge">neuro</div>
-    </div>
-
-    <div class="hero-eyebrow">Neuropsicopedagoga</div>
-    <div class="hero-name">Margareth<br><em>Almeida</em></div>
-    <div class="hero-role">Autismo · TDAH · Neurodiversidade</div>
-    <div class="hero-tagline">"Transformando desafios em conquistas — com ciência e afeto."</div>
-    <div class="rule"></div>
-
-    <div class="socials">
-      <a href="https://www.tiktok.com/@neuromargarethapoio?lang=en" class="soc" target="_blank">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px;vertical-align:-1px;margin-right:3px"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>TikTok
-      </a>
-      <a href="https://www.threads.com/@neuromargarethapoio" class="soc" target="_blank">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px;vertical-align:-1px;margin-right:3px"><path d="M12 3C6.5 3 2 6.5 2 11c0 2.5 1.5 4.5 4 5.8l-1 3 3.5-1.8c1.1.3 2.3.5 3.5.5 5.5 0 10-3.5 10-8s-4.5-7-10-7z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="11" r="1"/><circle cx="16" cy="11" r="1"/></svg>Threads
-      </a>
-    </div>
-  </div>
-
-
-  <!-- CAA NEURO FEATURE -->
-  <a href="https://www.adhdautism.online/" class="caa-feature" target="_blank" rel="noopener">
-    <div class="caa-feature-top">
-      <div class="caa-feature-icon">🧩</div>
-      <div>
-        <div class="caa-feature-kicker">App gratuito</div>
-        <div class="caa-feature-title">CAA NEURO</div>
-      </div>
-    </div>
-    <div class="caa-feature-copy">
-      Pranchas de Comunicação Alternativa e pareamento para crianças com TEA, TDAH e necessidades de apoio. Acesse, teste e baixe gratuitamente.
-    </div>
-    <div class="caa-feature-pills">
-      <span>Pranchas grátis</span>
-      <span>Pareamento</span>
-      <span>Comunicação CAA</span>
-      <span>Baixar cards</span>
-    </div>
-    <div class="caa-feature-btn">Abrir CAA NEURO gratuitamente →</div>
+  <a
+    class="wa-float"
+    href="https://api.whatsapp.com/send/?phone=5513978141244&text=Oi%20Margareth%21%20Vim%20pelo%20seu%20perfil&type=phone_number&app_absent=0"
+    target="_blank"
+    rel="noopener"
+    aria-label="Falar no WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
+  <main class="wrap">
+    <p class="welcome">
+      Que bom ter você aqui. <strong>Toda criança merece ser compreendida.</strong>
+    </p>
 
-  <!-- CAROUSEL NO TOPO -->
-  <div class="carousel-wrap" id="carousel">
-    <div class="carousel-track" id="carouselTrack">
-      <div class="carousel-slide">
-        <div class="carousel-emoji">💜</div>
-        <div class="carousel-msg">Seu filho com autismo <span class="hl">não precisa ser curado</span> — precisa ser compreendido, amado e ter o suporte certo. E eu estou aqui para isso.</div>
-        <div class="carousel-author">— Margareth Almeida</div>
-        <a href="https://api.whatsapp.com/send/?phone=5513978141244&text=Oi%20Margareth%21%20Vim%20pelo%20seu%20perfil%20%E2%9D%A4%EF%B8%8F&type=phone_number&app_absent=0" class="carousel-cta" target="_blank">Fale Comigo</a>
+    <header class="hero">
+      <div class="photo">
+        <div class="photo-ring">
+          <img src="image/perfil.jpg" alt="Retrato de Margareth Almeida, neuropsicopedagoga" width="118" height="118">
+        </div>
+        <span class="badge">neuro</span>
       </div>
-      <div class="carousel-slide">
-        <div class="carousel-emoji">🧩</div>
-        <div class="carousel-msg">Cada criança é única, e o TDAH <span class="hl">não é um limite</span> — é uma forma diferente de ver o mundo. Vamos juntos descobrir o potencial do seu filho.</div>
-        <div class="carousel-author">— Margareth Almeida</div>
-        <a href="https://api.whatsapp.com/send/?phone=5513978141244&text=Oi%20Margareth%21%20Preciso%20de%20ajuda%20com%20TDAH%20%F0%9F%92%9B&type=phone_number&app_absent=0" class="carousel-cta" target="_blank">Quero Saber Mais</a>
+
+      <p class="eyebrow">Neuropsicopedagoga</p>
+      <h1 class="name">Margareth<br><em>Almeida</em></h1>
+      <p class="role">Autismo · TDAH · Neurodiversidade</p>
+      <p class="tagline">Transformando desafios em conquistas, com ciência e afeto.</p>
+      <div class="divider" aria-hidden="true"></div>
+
+      <div class="socials">
+        <a class="soc" href="https://www.tiktok.com/@neuromargarethapoio?lang=en" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          TikTok
+        </a>
+        <a class="soc" href="https://www.threads.com/@neuromargarethapoio" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.25 8.5c-1.4 0-2.5.9-2.9 2.1A4.5 4.5 0 0 0 12 7.5c-2.5 0-4.5 2.2-4.5 5s2 5 4.5 5c1.7 0 3.2-1 3.9-2.4.2 1.4 1.3 2.4 2.7 2.4"/><path d="M19.25 8.5V17"/></svg>
+          Threads
+        </a>
       </div>
-      <div class="carousel-slide">
-        <div class="carousel-emoji">🤝</div>
-        <div class="carousel-msg">Mãe, pai, cuidador... <span class="hl">vocês não estão sozinhos</span>. Existe orientação especializada que faz toda a diferença no desenvolvimento do seu filho.</div>
-        <div class="carousel-author">— Margareth Almeida</div>
-        <a href="https://api.whatsapp.com/send/?phone=5513978141244&text=Oi%20Margareth%21%20Preciso%20de%20orienta%C3%A7%C3%A3o%20%F0%9F%99%8F&type=phone_number&app_absent=0" class="carousel-cta" target="_blank">Conversar Agora</a>
-      </div>
-      <div class="carousel-slide">
-        <div class="carousel-emoji">⭐</div>
-        <div class="carousel-msg">A avaliação neurodesenvolvimental certa pode <span class="hl">mudar toda a trajetória</span> do seu filho. Quanto antes identificar, mais cedo intervir.</div>
-        <div class="carousel-author">— Margareth Almeida</div>
-        <a href="https://teste-triagem-neurodesenvolvimental.vercel.app/" class="carousel-cta" target="_blank">Fazer Teste de Triagem</a>
-      </div>
-      <div class="carousel-slide">
-        <div class="carousel-emoji">📚</div>
-        <div class="carousel-msg">Eu criei ebooks, materiais e atividades pensados especialmente para <span class="hl">facilitar o seu dia a dia</span>. Porque conhecimento é a melhor ferramenta.</div>
-        <div class="carousel-author">— Margareth Almeida</div>
-        <a href="https://template-link.vercel.app/" class="carousel-cta" target="_blank">Ver Materiais Grátis</a>
-      </div>
+    </header>
+
+    <aside class="quote">
+      <p>
+        Seu filho com autismo <span>não precisa ser curado</span>.
+        Precisa ser compreendido, amado e ter o suporte certo.
+      </p>
+      <footer>Margareth Almeida</footer>
+    </aside>
+
+    <div class="sect"><span>Conteúdo</span></div>
+    <nav class="links" aria-label="Conteúdo">
+      <a class="lnk accent" href="https://materia-neuropsicopedagoga-margaret.vercel.app/" target="_blank" rel="noopener">
+        <div class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <div class="lnk-body">
+          <div class="lnk-title">Matérias da Margareth</div>
+          <div class="lnk-sub">Artigos para famílias e cuidadores</div>
+        </div>
+        <div class="arr" aria-hidden="true">→</div>
+      </a>
+
+      <a class="lnk" href="https://teste-triagem-neurodesenvolvimental.vercel.app/" target="_blank" rel="noopener">
+        <div class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-6 6c0 4 6 12 6 12s6-8 6-12a6 6 0 0 0-6-6z"/><circle cx="12" cy="9" r="2"/></svg>
+        </div>
+        <div class="lnk-body">
+          <div class="lnk-title">Triagem neurodesenvolvimental</div>
+          <div class="lnk-sub">Ferramenta gratuita de avaliação inicial</div>
+        </div>
+        <div class="arr" aria-hidden="true">→</div>
+      </a>
+    </nav>
+
+    <div class="sect"><span>Contato</span></div>
+    <nav class="links" aria-label="Contato">
+      <a class="lnk whatsapp" href="https://api.whatsapp.com/send/?phone=5513978141244&text=Oi%20Margareth%21%20Vim%20pelo%20seu%20perfil&type=phone_number&app_absent=0" target="_blank" rel="noopener">
+        <div class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </div>
+        <div class="lnk-body">
+          <div class="lnk-title">WhatsApp</div>
+          <div class="lnk-sub">Conversa direta com a Margareth</div>
+        </div>
+        <div class="arr" aria-hidden="true">→</div>
+      </a>
+
+      <a class="lnk" href="https://www.brterapeutas.com.br/minhapagina/praia-grande/neuropsicopedagogia/5299" target="_blank" rel="noopener">
+        <div class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="lnk-body">
+          <div class="lnk-title">BR Terapeutas</div>
+          <div class="lnk-sub">Perfil, avaliações e agendamentos</div>
+        </div>
+        <div class="arr" aria-hidden="true">→</div>
+      </a>
+    </nav>
+
+    <div class="sect"><span>Especialidades</span></div>
+    <div class="pills">
+      <span class="pill">Autismo (TEA)</span>
+      <span class="pill">TDAH</span>
+      <span class="pill">Neuropsicopedagogia</span>
+      <span class="pill">Avaliação neurocognitiva</span>
+      <span class="pill">Orientação a pais</span>
+      <span class="pill">Desenvolvimento infantil</span>
     </div>
-    <div class="carousel-nav">
-      <div class="carousel-btn" id="prevBtn">‹</div>
-      <div style="display:flex;gap:6px" id="carouselDots">
-        <div class="carousel-dot active"></div>
-        <div class="carousel-dot"></div>
-        <div class="carousel-dot"></div>
-        <div class="carousel-dot"></div>
-        <div class="carousel-dot"></div>
-      </div>
-      <div class="carousel-btn" id="nextBtn">›</div>
-    </div>
-  </div>
 
-  <!-- DESTAQUES -->
-  <div class="sect-head">
-    <div class="sect-line"></div>
-    <div class="sect-label">Destaques</div>
-    <div class="sect-line"></div>
-  </div>
-
-  <div class="links">
-    <a href="https://materia-neuropsicopedagoga-margaret.vercel.app/" class="lnk primary" target="_blank">
-      <span class="lnk-badge">site</span>
-      <div class="lnk-icon">📘</div>
-      <div class="lnk-body">
-        <div class="lnk-title">Leia as Materias Escritas Por Margareth Almeida</div>
-        <div class="lnk-sub">Conteúdo completo para famílias</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-
-    <a href="https://brinqueteando.online/" class="lnk featured" target="_blank">
-      <span class="lnk-badge">loja</span>
-      <div class="lnk-icon">🧸</div>
-      <div class="lnk-body">
-        <div class="lnk-title">Loja brinqueTEAndo</div>
-        <div class="lnk-sub">Brinquedos educativos e sensoriais</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-
-    <a href="https://margarethebook.vercel.app/" class="lnk primary" target="_blank">
-      <span class="lnk-badge">livro</span>
-      <div class="lnk-icon">💛</div>
-      <div class="lnk-body">
-        <div class="lnk-title">Não Era Falta de Amor</div>
-        <div class="lnk-sub">Para pais que se cobram demais</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-  </div>
-
-  <!-- RECURSOS & EBOOKS -->
-  <div class="sect-head">
-    <div class="sect-line"></div>
-    <div class="sect-label">Recursos & ebooks</div>
-    <div class="sect-line"></div>
-  </div>
-
-  <div class="links">
-    <a href="https://teste-triagem-neurodesenvolvimental.vercel.app/" class="lnk featured" target="_blank">
-      <span class="lnk-badge">teste</span>
-      <div class="lnk-icon">🧠</div>
-      <div class="lnk-body">
-        <div class="lnk-title">Teste de Triagem Neurodesenvolvimental</div>
-        <div class="lnk-sub">Avaliação do desenvolvimento neurocognitivo</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-
-    <a href="https://pay.kiwify.com.br/SZHV1bD" class="lnk primary" target="_blank">
-      <span class="lnk-badge">ebook</span>
-      <div class="lnk-icon">🎯</div>
-      <div class="lnk-body">
-        <div class="lnk-title">5 Estratégias Secretas — Comunicação com Autismo</div>
-        <div class="lnk-sub">Ebook exclusivo com método comprovado</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-
-    <a href="https://template-link.vercel.app/" class="lnk" target="_blank">
-      <span class="lnk-badge">free</span>
-      <div class="lnk-icon">🎁</div>
-      <div class="lnk-body">
-        <div class="lnk-title">Baixe Materiais Grátis</div>
-        <div class="lnk-sub">Material pedagógico selecionado</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-
-    <a href="https://mundo-do-leo.base44.app/" class="lnk primary" target="_blank">
-      <span class="lnk-badge">ebook</span>
-      <div class="lnk-icon">📖</div>
-      <div class="lnk-body">
-        <div class="lnk-title">O Mundo Colorido do Leo</div>
-        <div class="lnk-sub">Livro infantil sobre neurodiversidade</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-
-    <a href="https://tdah-autismo.vercel.app/" class="lnk" target="_blank">
-      <span class="lnk-badge">ebook</span>
-      <div class="lnk-icon">💜</div>
-      <div class="lnk-body">
-        <div class="lnk-title">Pequenos Gigantes — TDAH & Autismo</div>
-        <div class="lnk-sub">Ebook sobre superação e neurodiversidade</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-  </div>
-
-  <!-- CONTATO -->
-  <div class="sect-head">
-    <div class="sect-line"></div>
-    <div class="sect-label">Contato</div>
-    <div class="sect-line"></div>
-  </div>
-
-  <div class="links">
-    <a href="https://www.brterapeutas.com.br/minhapagina/praia-grande/neuropsicopedagogia/5299" class="lnk" target="_blank">
-      <span class="lnk-badge">perfil</span>
-      <div class="lnk-icon">⭐</div>
-      <div class="lnk-body">
-        <div class="lnk-title">BR Terapeutas</div>
-        <div class="lnk-sub">Avaliações e agendamentos</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-
-    <a href="https://api.whatsapp.com/send/?phone=5513978141244&text=Oi%20Margareth%21%20Vim%20pelo%20seu%20perfil%20%E2%9D%A4%EF%B8%8F&type=phone_number&app_absent=0" class="lnk whatsapp" target="_blank">
-      <span class="lnk-badge">contato</span>
-      <div class="lnk-icon">💬</div>
-      <div class="lnk-body">
-        <div class="lnk-title">Fale comigo no WhatsApp</div>
-        <div class="lnk-sub">Atendimento personalizado para você</div>
-      </div>
-      <div class="lnk-arr">→</div>
-    </a>
-  </div>
-
-  <!-- MARQUEE -->
-  <div class="marquee-wrap">
-    <div class="marquee-inner">
-      <span>Autismo</span><span class="accent">✦</span>
-      <span>TDAH</span><span class="accent">✦</span>
-      <span>Neurodiversidade</span><span class="accent">✦</span>
-      <span>Desenvolvimento Infantil</span><span class="accent">✦</span>
-      <span>Neuropsicopedagogia</span><span class="accent">✦</span>
-      <span>TEA</span><span class="accent">✦</span>
-      <span>Orientação Familiar</span><span class="accent">✦</span>
-      <span>ABA</span><span class="accent">✦</span>
-      <span>Autismo</span><span class="accent">✦</span>
-      <span>TDAH</span><span class="accent">✦</span>
-      <span>Neurodiversidade</span><span class="accent">✦</span>
-      <span>Desenvolvimento Infantil</span><span class="accent">✦</span>
-      <span>Neuropsicopedagogia</span><span class="accent">✦</span>
-      <span>TEA</span><span class="accent">✦</span>
-      <span>Orientação Familiar</span><span class="accent">✦</span>
-      <span>ABA</span><span class="accent">✦</span>
-    </div>
-  </div>
-
-  <!-- ESPECIALIDADES -->
-  <div class="sect-head" style="margin-top:36px">
-    <div class="sect-line"></div>
-    <div class="sect-label">Especialidades</div>
-    <div class="sect-line"></div>
-  </div>
-
-  <div class="pills">
-    <span class="pill">Autismo (TEA)</span>
-    <span class="pill">TDAH</span>
-    <span class="pill">Neuropsicopedagogia</span>
-    <span class="pill">Avaliação Neurocognitiva</span>
-    <span class="pill">Orientação a Pais</span>
-    <span class="pill">ABA</span>
-    <span class="pill">Desenvolvimento Infantil</span>
-  </div>
-
-  <!-- FOOTER -->
-  <div class="footer">
-    <div class="footer-sig">Margareth Almeida</div>
-    <div class="footer-crp">NEUROPSICOPEDAGOGA · AUTISMO & TDAH</div>
-  </div>
-
-</div>
-
-<script>
-// === PARTICLES ===
-(function(){
-  const c=document.getElementById('particles');
-  const colors=['rgba(184,115,58,','rgba(232,160,96,','rgba(26,74,110,'];
-  for(let i=0;i<20;i++){
-    const p=document.createElement('div');
-    p.classList.add('particle');
-    const s=Math.random()*2.5+0.5;
-    const color=colors[Math.floor(Math.random()*3)];
-    p.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;background:${color}${(Math.random()*0.4+0.15).toFixed(2)};box-shadow:0 0 ${s*3}px ${color}${(Math.random()*0.2).toFixed(2)};animation-duration:${Math.random()*14+10}s;animation-delay:${Math.random()*10}s;--drift:${(Math.random()*60-30).toFixed(0)}px;`;
-    c.appendChild(p);
-  }
-})();
-
-// === CURSOR ===
-(function(){
-  const dot=document.querySelector('.cursor-dot');
-  const ring=document.getElementById('ring');
-  let mx=0,my=0,rx=0,ry=0;
-  if(window.matchMedia('(hover:none)').matches)return;
-  document.addEventListener('mousemove',e=>{
-    mx=e.clientX;my=e.clientY;
-    dot.style.left=mx+'px';dot.style.top=my+'px';
-  });
-  function lerp(a,b,t){return a+(b-a)*t}
-  function loop(){
-    rx=lerp(rx,mx,0.35);ry=lerp(ry,my,0.35);
-    ring.style.left=rx+'px';ring.style.top=ry+'px';
-    requestAnimationFrame(loop);
-  }
-  loop();
-  document.querySelectorAll('.lnk,.soc,.pill,.wa-float').forEach(el=>{
-    el.addEventListener('mouseenter',()=>{
-      ring.style.transform='translate(-50%,-50%) scale(1.8)';
-      ring.style.borderColor='rgba(184,115,58,0.5)';
-    });
-    el.addEventListener('mouseleave',()=>{
-      ring.style.transform='translate(-50%,-50%) scale(1)';
-      ring.style.borderColor='rgba(255,255,255,0.4)';
-    });
-  });
-})();
-
-// === CAROUSEL ===
-(function(){
-  const track=document.getElementById('carouselTrack');
-  const dots=document.querySelectorAll('.carousel-dot');
-  const prevBtn=document.getElementById('prevBtn');
-  const nextBtn=document.getElementById('nextBtn');
-  let current=0;
-  const total=dots.length;
-  function goTo(index){
-    current=((index%total)+total)%total;
-    track.style.transform=`translateX(-${current*100}%)`;
-    dots.forEach((d,i)=>d.classList.toggle('active',i===current));
-  }
-  prevBtn.addEventListener('click',()=>goTo(current-1));
-  nextBtn.addEventListener('click',()=>goTo(current+1));
-  dots.forEach((d,i)=>d.addEventListener('click',()=>goTo(i)));
-  setInterval(()=>goTo(current+1),5000);
-  let sx=0;
-  const wrap=document.getElementById('carousel');
-  wrap.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
-  wrap.addEventListener('touchend',e=>{
-    const diff=sx-e.changedTouches[0].clientX;
-    if(Math.abs(diff)>50)goTo(current+(diff>0?1:-1));
-  },{passive:true});
-})();
-</script>
+    <footer class="footer">
+      <div class="footer-name">Margareth Almeida</div>
+      <div class="footer-role">Neuropsicopedagoga · Autismo e TDAH</div>
+    </footer>
+  </main>
 </body>
 </html>
