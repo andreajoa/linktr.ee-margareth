@@ -2,3 +2,4 @@ User-agent: *
 Disallow: /dashboard
 Disallow: /api/
 
+Sitemap: https://link-margareth.neuromargareth.com.br/sitemap.xml
